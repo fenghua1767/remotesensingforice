@@ -1,0 +1,21 @@
+{
+  "202405": {
+    "manual_snowline": "D:\\seceret\\report\\img\\snowlineas\\testsls1\\sls1.gdb",
+    "manual_layer": "snowline1",
+    "clip_shps": [
+      "D:\\seceret\\report\\yjq\\zln.shp"
+    ],
+    "cloud_mask": null,
+    "cloud_mask_layer": null
+  },
+  "202505": {
+    "manual_snowline": "D:\\seceret\\report\\img\\snowlineas\\testsls2\\sls2.gdb",
+    "manual_layer": "snowline2",
+    "clip_shps": [
+      "D:\\seceret\\report\\yjq\\zln.shp",
+      "D:\\seceret\\report\\yjq\\sdp.shp"
+    ],
+    "cloud_mask": "D:\\seceret\\report\\img\\snowlineas\\testsls2\\sls2.gdb",
+    "cloud_mask_layer": "cloud"
+  }
+}
